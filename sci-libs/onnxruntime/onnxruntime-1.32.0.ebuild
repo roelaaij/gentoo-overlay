@@ -80,6 +80,11 @@ PATCHES=(
 
 CMAKE_USE_DIR="${S}/cmake"
 
+src_unpack() {
+	default
+	mv ${WORKDIR}/microsoft-onnxruntime-* ${S} || die
+}
+
 src_prepare() {
 	cmake_src_prepare
 	cd ${WORKDIR}/onnx-${ONNX_V}

@@ -5,7 +5,7 @@ EAPI=8
 
 DISTUTILS_EXT=1
 DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3_{10..13} )
+PYTHON_COMPAT=( python3_{11..15} )
 inherit distutils-r1 flag-o-matic
 
 DESCRIPTION="NumPy aware dynamic Python compiler using LLVM"
@@ -18,7 +18,7 @@ KEYWORDS="~amd64"
 IUSE="debug"
 
 RDEPEND="
-	=dev-python/llvmlite-0.46*[$PYTHON_USEDEP]
+	=dev-python/llvmlite-0.50*[$PYTHON_USEDEP]
 	>=dev-python/numpy-2.0[$PYTHON_USEDEP]
 "
 DEPEND="${RDEPEND}"
